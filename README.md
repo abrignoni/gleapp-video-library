@@ -6,6 +6,6 @@ GLEAPP reads videos with OpenCV, and OpenCV reads them with FFmpeg. The download
 
 Each release here has the built files, the FFmpeg source they were built from, the changes made to it, the settings of the build and the SHA-256 of every file. The scripts that build and check them are in the GLEAPP repository, and GLEAPP takes only the files whose SHA-256 it knows.
 
-FFmpeg is free software under the LGPL version 2.1 or later. It belongs to its authors: https://ffmpeg.org. This is not a release of the FFmpeg project.
+FFmpeg is free software and belongs to its authors: https://ffmpeg.org. The Windows and Linux files are under the LGPL version 2.1 or later, the macOS files, with the settings of conda-forge, under the LGPL version 3 or later. The texts are in each release. This is not a release of the FFmpeg project.
 
 Questions and problems: https://github.com/abrignoni/GLEAPP/issues
